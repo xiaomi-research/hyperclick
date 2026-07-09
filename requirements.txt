@@ -1,0 +1,26 @@
+# Core dependencies for HyperClick
+accelerate==1.10.0
+datasets==4.0.0
+deepspeed==0.15.4
+einops==0.8.1
+filelock==3.18.0
+flash-attn==2.7.1.post1
+huggingface-hub==0.34.4
+numpy==1.26.4
+packaging==25.0
+pillow==11.3.0
+pycocotools==2.0.10
+PyYAML==6.0.2
+scipy==1.15.3
+torch==2.6.0
+transformers==4.49.0
+trl==0.17.0
+
+# Optional dependencies for additional functionality
+# wandb==0.18.3  # For experiment tracking
+# tensorboardx==2.6.4  # For tensorboard logging
+# qwen-vl-utils==0.0.11  # For Qwen model utilities
+# babel==2.17.0  # For localization
+# python-Levenshtein==0.27.1  # For string matching
+# matplotlib==3.10.5  # For plotting
+# openai==1.99.9  # For OpenAI API integration

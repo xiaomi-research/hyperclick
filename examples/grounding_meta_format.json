@@ -1,0 +1,34 @@
+[
+    {
+        "id": 415714,
+        "image_path": "examples/images/10988239.png",
+        "images": [
+          "examples/images/10988239.png"
+        ],
+        "max_pixels": 4390400,
+        "height": 1080,
+        "width": 1920,
+        "resized_height": 1092,
+        "resized_width": 1932,
+        "instruction": "Privacy Policy",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Point to the UI element most relevant to \"Privacy Policy\", output its coordinates using JSON format:\n```json\n[{\"point_2d\": [x, y], \"label\": \"object name/description\"}]\n<image>```"
+          }
+        ],
+        "rela_box": [
+          0.59375,
+          0.8435185185185186,
+          0.6526041666666667,
+          0.8629629629629629
+        ],
+        "abs_box": [
+          1147,
+          921,
+          1260,
+          942
+        ],
+        "solution": "[1147, 921, 1260, 942]"
+      }
+]
