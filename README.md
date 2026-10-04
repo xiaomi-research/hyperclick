@@ -1,7 +1,7 @@
 # HyperClick: Advancing Reliable GUI Grounding via Uncertainty Calibration
 
 <p align="center">
-🤗 <a href="https://github.com/xiaomi-research/hyperclick">HyperClick</a> · 📑 <a href="https://github.com/xiaomi-research/hyperclick">Paper</a> ⭐ <a href="https://github.com/xiaomi-research/hyperclick">GitHub</a>
+🤗 <a href="https://huggingface.co/SeerRay-Lab/Qwen2.5-VL-7B-HyperClick">HyperClick</a> · 📑 <a href="https://arxiv.org/pdf/2510.27266">Paper</a> ⭐ <a href="https://github.com/xiaomi-research/hyperclick">GitHub</a>
 </p>
 
 
